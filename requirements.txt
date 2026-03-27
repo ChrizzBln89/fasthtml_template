@@ -1,0 +1,5 @@
+python-fasthtml
+fastpg
+python-dotenv
+uvicorn
+yfinance
