@@ -1,7 +1,8 @@
 import os
+from pathlib import Path
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
 STAGE = os.getenv("STAGE", "DEV")
 DATABASE_URL = os.getenv("DATABASE_URL", "")

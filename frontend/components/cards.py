@@ -1,13 +1,12 @@
 from fasthtml.common import *
 
 
-def stat_card(title, value, description=""):
-    return Div(cls="stat")(
-        Div(title, cls="stat-title"),
-        Div(value, cls="stat-value"),
-        Div(description, cls="stat-desc") if description else None,
+def hero_card(title, subtitle=""):
+    return Div(cls="hero min-h-[50vh]")(
+        Div(cls="hero-content text-center")(
+            Div(cls="max-w-md")(
+                H1(title, cls="text-5xl font-bold"),
+                P(subtitle, cls="py-6") if subtitle else None,
+            ),
+        ),
     )
-
-
-def stats_row(*cards):
-    return Div(cls="stats shadow w-full")(*cards)
